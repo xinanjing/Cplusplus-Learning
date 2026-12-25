@@ -1,3 +1,16 @@
-# learning_C-
+# learning_C++
 学习记录
 记录C++学习之旅，加油
+
+
+## 学习目录
+1. [冒泡排序](bubble_sort.cpp)
+2. [if 语句：高考分数判断](if_example1.cpp)
+3. [if 语句：三只小猪体重比较](if_pig_example.cpp)
+4. [三目运算符：三只小猪体重比较](Ternary%20Operator_example.cpp)
+
+## 说明
+- `if_example1.cpp`：使用嵌套 `if-else` 判断高考分数和录取学校。
+- `if_pig_example.cpp`：使用 `if-else` 比较三只小猪的体重。
+- `Ternary Operator_example.cpp`：使用三目运算符比较三只小猪的体重。
+- `bubble_sort.cpp`：使用指针、数组和函数实现冒泡排序。
