@@ -9,6 +9,7 @@
 3. [if 语句：三只小猪体重比较](if_pig_example.cpp)
 4. [三目运算符：三只小猪体重比较](Ternary%20Operator_example.cpp)
 5. [switch 语句：电影评分判断](switch_film_example.cpp)
+6. [while 循环：猜数字游戏](while_example.cpp)
 
 
 ## 说明
@@ -17,3 +18,5 @@
 - `Ternary Operator_example.cpp`：使用三目运算符比较三只小猪的体重。
 - `bubble_sort.cpp`：使用指针、数组和函数实现冒泡排序。
 - `switch_film_example.cpp`：使用 `switch-case` 根据电影评分输出评价。
+- `while_example.cpp`：使用 `while` 循环和随机数实现猜数字游戏，最多猜测 9 次，猜错后提示过大或过小。
+
