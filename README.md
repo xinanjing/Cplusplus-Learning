@@ -12,6 +12,7 @@
 6. [while 循环：猜数字游戏](while_example.cpp)
 7. [do...while 循环：水仙花数](do_while_example.cpp)
 8. [for 循环：敲桌子](for_example.cpp)
+9. [嵌套 for 循环：打印星号矩阵](Nested_loop_for_example1.cpp)
 
 
 
@@ -25,5 +26,6 @@
 - `while_example.cpp`：使用 `while` 循环和随机数实现猜数字游戏，最多猜测 9 次，猜错后提示过大或过小。
 - `do_while_example.cpp`：使用 `do...while` 遍历所有三位数，通过个位、十位、百位的立方和判断水仙花数。
 - `for_example.cpp`：使用 `for` 循环遍历 1~100，判断个位或十位是否为 7，或者是否为 7 的倍数。
+- `Nested_loop_for_example1.cpp`：使用外层循环控制行数、内层循环控制每行的星号数量，打印 10 行 10 列的星号矩阵。
 
 
